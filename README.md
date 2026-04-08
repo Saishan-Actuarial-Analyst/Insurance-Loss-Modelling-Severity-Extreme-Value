@@ -39,7 +39,7 @@ insurance applications.
 ## Repository Structure
 
 ```         
-risk-theory-aggregate-loss-models/
+Insurance-Loss-Modelling-Severity-Extreme-Value/
 ├── 01_claims_distribution_fitting.R    # Full MLE pipeline: Weibull, Gamma, Lognormal
 ├── METHODOLOGY.md                      # Detailed statistical methodology notes
 ├── Claims_data.csv                     # 1,743 insurance claim severities
